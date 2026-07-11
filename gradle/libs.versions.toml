@@ -1,0 +1,48 @@
+[versions]
+java = "25"
+kotlin = "2.4.0" # https://github.com/JetBrains/kotlin
+dokka = "2.2.0" # https://github.com/kotlin/dokka
+loom = "1.17-SNAPSHOT" # https://fabricmc.net/develop/
+moddev = "2.0.141" # https://projects.neoforged.net/neoforged/moddevgradle
+
+minecraft = "26.2"
+minecraft-range = "[26.2, 26.3)"
+mixin = "0.17.3+mixin.0.8.7"
+mixin-extras = "0.5.3"
+
+fabric = "0.153.0+26.2" # https://fabricmc.net/develop/
+fabric-loader = "0.19.3" # https://fabricmc.net/develop/
+fabric-kotlin = "1.13.12+kotlin.2.4.0"
+fabric-yacl = "3.9.5+26.2-fabric"
+fabric-menu = "20.0.0-beta.4"
+
+neo-form = "26.2-1" # https://projects.neoforged.net/neoforged/neoform
+neo-forge = "26.2.0.7-beta" # https://projects.neoforged.net/neoforged/neoforge
+neo-range = "[26.2, 26.3)"
+neo-kotlin = "6.3.0"
+neo-kotlin-range = "[6.3, )"
+neo-kotlin-lang = "2.12.1-k2.4.0-3.1+neoforge"
+neo-kotlin-lang-range = "[1, )"
+neo-yacl = "3.9.5+26.2-neoforge"
+
+[plugins]
+loom = { id = "net.fabricmc.fabric-loom", version.ref = "loom" }
+moddev = { id = "net.neoforged.moddev", version.ref = "moddev" }
+
+[libraries]
+mixin = { group = "net.fabricmc", name = "sponge-mixin", version.ref = "mixin" }
+mixin-extras = { group = "io.github.llamalad7", name = "mixinextras-common", version.ref = "mixin-extras" }
+minecraft = { group = "com.mojang", name = "minecraft", version.ref = "minecraft" }
+fabric-loader = { group = "net.fabricmc", name = "fabric-loader", version.ref = "fabric-loader" }
+fabric-kotlin = { group = "net.fabricmc", name = "fabric-language-kotlin", version.ref = "fabric-kotlin" }
+fabric-api = { group = "net.fabricmc.fabric-api", name = "fabric-api", version.ref = "fabric" }
+fabric-yacl = { group = "dev.isxander", name = "yet-another-config-lib", version.ref = "fabric-yacl" }
+fabric-menu = { group = "com.terraformersmc", name = "modmenu", version.ref = "fabric-menu" }
+
+neo-yacl = { group = "dev.isxander", name = "yet-another-config-lib", version.ref = "neo-yacl" }
+neo-kotlin = { group = "thedarkcolour", name = "kotlinforforge-neoforge", version.ref = "neo-kotlin" }
+neo-kotlin-lang = { group = "dev.nyon", name = "KotlinLangForge", version.ref = "neo-kotlin-lang" }
+
+[bundles]
+fabric = ["fabric-loader", "fabric-kotlin", "fabric-api", "fabric-yacl", "fabric-menu"]
+neoforge = ["neo-kotlin", "neo-yacl"]

@@ -1,0 +1,62 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "authors": [
+        "${mod_author}"
+    ],
+    "contact": {
+        "homepage": "https://fabricmc.net/",
+        "sources": "https://github.com/FabricMC/fabric-example-mod"
+    },
+    "license": "${license}",
+    "icon": "${mod_id}.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            {
+                "adapter": "kotlin",
+                "value": "eu.sheepearrr.spiteful.Spiteful"
+            }
+        ],
+        "client": [
+            {
+                "adapter": "kotlin",
+                "value": "eu.sheepearrr.spiteful.client.SpitefulClient"
+            }
+        ],
+        "fabric-datagen": [
+            {
+                "adapter": "kotlin",
+                "value": "eu.sheepearrr.spiteful.client.datagen.SpitefulDatagen"
+            }
+        ],
+        "modmenu": [
+            "eu.sheepearrr.spiteful.client.config.SpitefulModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "${mod_id}.mixins.json",
+        "${mod_id}.fabric.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "fabric-api": "*",
+        "minecraft": "~${minecraft_version}",
+        "java": ">=${java_version}",
+        "fabric-language-kotlin": ">=${fabric_language_kotlin_version}"
+    },
+    "suggests": {
+        "yet_another_config_lib_v3": ">=${yet_another_config_lib_fabric}"
+    },
+    "custom": {
+        "modmenu": {
+            "links": {
+
+            }
+        }
+    }
+}
+  
