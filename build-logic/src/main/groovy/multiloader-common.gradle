@@ -6,7 +6,7 @@ plugins {
 }
 
 base {
-    archivesName = "${modId}-${project.name}-${libs.versions.minecraft}"
+    archivesName = "${modId}-${project.name}+${libs.versions.minecraft}"
 }
 
 java {
