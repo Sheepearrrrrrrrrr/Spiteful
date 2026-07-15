@@ -78,6 +78,7 @@ class SpitefulEnglishLanguageProvider(output: FabricPackOutput, registryLookup: 
         builder.add("category.gui.hud.spyglass_overlay_sprite.description".identifier().toLanguageKey("config"), "The sprite used by the spyglass scope overlay")
         builder.add("category.gui.hud.spyglass_overlay_frame".identifier().toLanguageKey("config"), "Spyglass Frame Color")
         builder.add("category.gui.hud.spyglass_overlay_frame.description".identifier().toLanguageKey("config"), "The color of the frame surrounding the spyglass scope overlay sprite when scoping")
+        builder.add("category.gui.screens".identifier().toLanguageKey("config"), "Screens")
         builder.add("category.gui.screens.spyglass_empty_sprite".identifier().toLanguageKey("config"), "Empty Spyglass Sprite")
         builder.add("category.gui.screens.spyglass_empty_sprite.description".identifier().toLanguageKey("config"), "The sprite overlayed over the spyglass slot in the inventory when it is empty")
         builder.add("category.gui.screens.position".identifier().toLanguageKey("config"), "Slot Positions")
