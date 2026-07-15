@@ -93,6 +93,7 @@ processResources {
             'fabric_loader_version'          : libs.versions.fabric.loader.get(),
             'fabric_language_kotlin_version' : libs.versions.fabric.kotlin.get(),
             'yet_another_config_lib_fabric'  : libs.versions.fabric.yacl.get(),
+            'modmenu_version'                : libs.versions.fabric.menu.get(),
             'mod_name'                       : modName,
             'mod_author'                     : modAuthor,
             'mod_id'                         : modId,

@@ -8,8 +8,10 @@
         "${mod_author}"
     ],
     "contact": {
-        "homepage": "https://fabricmc.net/",
-        "sources": "https://github.com/FabricMC/fabric-example-mod"
+        "homepage": "https://modrinth.com/mod/spiteful",
+        "sources": "https://github.com/Sheepearrrrrrrrrr/Spiteful",
+        "issues": "https://github.com/Sheepearrrrrrrrrr/Issues/issues",
+        "discord": "https://discord.gg/s5uthYQUWE"
     },
     "license": "${license}",
     "icon": "${mod_id}.png",
@@ -49,12 +51,15 @@
         "fabric-language-kotlin": ">=${fabric_language_kotlin_version}"
     },
     "suggests": {
-        "yet_another_config_lib_v3": ">=${yet_another_config_lib_fabric}"
+        "yet_another_config_lib_v3": ">=${yet_another_config_lib_fabric}",
+        "modmenu": ">={modmenu_version}"
     },
     "custom": {
         "modmenu": {
             "links": {
-
+                "modmenu.discord": "https://discord.gg/s5uthYQUWE",
+                "modmenu.kofi": "https://ko-fi.com/sheepearrrrrrrrrrrrr",
+                "modmenu.modrinth": "https://modrinth.com/mod/spiteful"
             }
         }
     }
