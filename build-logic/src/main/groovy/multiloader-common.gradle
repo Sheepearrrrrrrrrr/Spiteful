@@ -6,7 +6,7 @@ plugins {
 }
 
 base {
-    archivesName = "${modId}-${project.name}+${libs.versions.minecraft}"
+    archivesName = "${modId}-${project.name}-${project.version}+${libs.versions.minecraft.asProvider().get()}"
 }
 
 java {
@@ -61,8 +61,15 @@ tasks.named("javadocJar", Jar) {
     from(tasks.named("dokkaGenerate"))
 }
 
-jar {
+tasks.withType(Jar).configureEach {
+    if (archiveClassifier.getOrElse("")) {
+        archiveFileName = "${archiveBaseName.get()}-${archiveClassifier.get()}.jar"
+    } else {
+        archiveFileName = "${archiveBaseName.get()}.jar"
+    }
+}
 
+jar {
     manifest {
         attributes([
                 'Specification-Title'   : modName,
